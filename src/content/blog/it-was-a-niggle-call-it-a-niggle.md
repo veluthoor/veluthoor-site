@@ -29,4 +29,4 @@ Because a real injury reshapes you. For about a year and a half, I couldn't do t
 
 So to the influencers: rest when you need to. Take the two days. Just call it what it is: a niggle, a tweak, a smart break. Because when you call it an injury and bounce back by the weekend, you shrink the word for the rest of us who are still learning to trust our own legs.
 
-And if you've been out for months and the internet has made you feel dramatic, You are definitely not :)
+And if you've been out for months and the internet has made you feel dramatic, you are definitely not :)
