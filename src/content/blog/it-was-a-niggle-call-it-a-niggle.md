@@ -4,7 +4,7 @@ slug: "it-was-a-niggle-call-it-a-niggle"
 date: "2026-12-15"
 status: "published"
 excerpt: ""
-feature_image: ""
+feature_image: "/images/niggle-evening-walk.jpg"
 ---
 
 Every few weeks, my Instagram feed serves up the same story. An influencer announces they're injured. Their training block is on hold, and suddenly there are eight reels about it. Two days later, they're back out running like nothing happened.
